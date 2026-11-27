@@ -1,1 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="628" viewBox="0 0 1200 628" role="img"><title>Governance &amp; Accountability</title><defs><linearGradient id="bg"><stop stop-color="#fff"/><stop offset=".54" stop-color="#f4fcfd"/><stop offset="1" stop-color="#83b9db"/></linearGradient><linearGradient id="b"><stop stop-color="#091b39"/><stop offset="1" stop-color="#34739b"/></linearGradient><linearGradient id="d"><stop stop-color="#d8faff"/><stop offset=".5" stop-color="#25688f"/><stop offset="1" stop-color="#9fe0fa"/></linearGradient></defs><rect width="1200" height="628" fill="url(#bg)"/><path d="M620 210 1010 0H1200V628H690L1200 445V150Z" fill="#76add2" opacity=".45"/><path d="M0 480Q240 620 620 550T1200 450V628H0Z" fill="#a0d2ed" opacity=".65"/><text x="62" y="76" font-family="Georgia,serif" font-size="49" font-weight="bold" fill="#0b1c39">JAZB</text><path d="M215 40v38" stroke="#173a60" stroke-width="2"/><path d="M64 108H551L528 156H64Z" fill="url(#b)"/><path d="M558 108h14l-24 48h-14Z" fill="#9edbf5"/><text x="83" y="141" font-family="Arial,sans-serif" font-size="25" letter-spacing="5" font-weight="bold" fill="white">FRIDAY FRAMEWORK</text><text x="64" y="207" font-family="Arial,sans-serif" font-size="36" font-weight="bold" font-style="italic" fill="#477fa9">002</text><path d="M150 193H425" stroke="#8cbde0" stroke-width="3"/><g fill="#0b1b37" font-family="Georgia,serif" font-weight="bold" font-size="65"><text x="62" y="283">Governance &amp;</text><text x="62" y="353">Accountability</text></g><g font-family="Arial,sans-serif" font-size="31" fill="#10284a"><text x="64" y="410">Who Is Responsible for</text><text x="64" y="448">Cybersecurity?</text></g><path d="M64 505H660L644 545H49Z" fill="#b7e2f7"/><text x="74" y="532" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#10284a">Governance • Security • Accountability</text><path d="M60 577v25" stroke="#8ec9ef" stroke-width="5"/><text x="77" y="596" font-family="Arial,sans-serif" font-size="23" font-weight="bold" letter-spacing="1" fill="#10284a">JAZB | November 13, 2026</text><g stroke="#e5fbff" stroke-width="3" fill="url(#d)"><path d="M710 450 942 350 1174 450 942 550Z"/><path d="M710 356 942 256 1174 356 942 456Z"/><path d="M710 262 942 162 1174 262 942 362Z"/><path d="M710 168 942 68 1174 168 942 268Z"/></g><g fill="none" stroke="#e1faff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M942 138v39m-65 15v-15h130v15"/><path d="M912 424h60l-5 35q-8 22-25 30-18-8-25-30Z M928 455l10 10 19-22"/><path d="M912 330h60m-60 17h60m-60 17h40"/></g><g fill="#d4f5ff"><rect x="917" y="111" width="50" height="28" rx="4"/><rect x="858" y="192" width="38" height="24" rx="4"/><rect x="923" y="192" width="38" height="24" rx="4"/><rect x="988" y="192" width="38" height="24" rx="4"/><circle cx="942" cy="248" r="16"/><path d="M906 290q0-28 36-28t36 28Z"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="628" viewBox="0 0 1200 628" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">Friday Framework 002: Governance &amp; Accountability</title><desc id="svgDesc">JAZB Friday Framework 002, Who Is Responsible for Cybersecurity?, dated November 13, 2026. Detailed icy blue layered governance diagram.</desc>
+<defs>
+<linearGradient id="background" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f4fcff"/><stop offset=".42" stop-color="#fefefe"/><stop offset=".76" stop-color="#a0d4f1"/><stop offset="1" stop-color="#3b90c3"/></linearGradient>
+<radialGradient id="leftLight"><stop stop-color="white"/><stop offset=".8" stop-color="white" stop-opacity=".9"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+<linearGradient id="diagonal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d5f3ff"/><stop offset=".53" stop-color="#6eb3df"/><stop offset="1" stop-color="#0b649b"/></linearGradient>
+<linearGradient id="plate0" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c4f2ff"/><stop offset=".19" stop-color="#388fb9"/><stop offset=".52" stop-color="#0f5989"/><stop offset=".8" stop-color="#4da0c8"/><stop offset="1" stop-color="#d7f8ff"/></linearGradient>
+<linearGradient id="plate1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#defaff"/><stop offset=".24" stop-color="#5aabd0"/><stop offset=".55" stop-color="#246e99"/><stop offset=".85" stop-color="#77c1e1"/><stop offset="1" stop-color="#e4fcff"/></linearGradient>
+<linearGradient id="navy"><stop stop-color="#071532"/><stop offset=".68" stop-color="#15426b"/><stop offset="1" stop-color="#2672a9"/></linearGradient>
+<linearGradient id="tag"><stop stop-color="#a3d9fb"/><stop offset=".55" stop-color="#d0ecff"/><stop offset="1" stop-color="#90ccef"/></linearGradient>
+<linearGradient id="icon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#9cdcf5"/></linearGradient>
+<linearGradient id="shield" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#71d3f3"/><stop offset=".5" stop-color="#1b7db1"/><stop offset="1" stop-color="#0e4678"/></linearGradient>
+<filter id="softGlow" x="-15%" y="-35%" width="130%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="4" result="blur"/><feFlood flood-color="#b7fbff" flood-opacity=".5"/><feComposite in2="blur" operator="in" result="color"/><feMerge><feMergeNode in="color"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="halo" x="-30%" y="-55%" width="160%" height="210%"><feGaussianBlur stdDeviation="13"/></filter>
+<filter id="textShadow" x="-10%" y="-15%" width="120%" height="130%"><feGaussianBlur in="SourceAlpha" stdDeviation=".6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="628" fill="url(#background)"/>
+<path d="M480 0H1200V628H800L1200 475V35L940 160Z" fill="url(#diagonal)" opacity=".38"/>
+<path d="M875 0H1200L785 242 540 297Z" fill="#72c0ec" opacity=".38"/>
+<path d="M1050 0H1200V185L899 59Z" fill="#1769a7" opacity=".4"/>
+<path d="M1050 0 1200 0 1200 28 903 179Z" fill="#1c699d" opacity=".39"/>
+<path d="M0 460 Q305 600 609 500 T1200 517V628H0Z" fill="#effcff" opacity=".72"/>
+<path d="M0 572 Q220 638 463 571 T1200 531V628H0Z" fill="#65b7e9" opacity=".37"/>
+<path d="M0 596 Q246 647 460 603 T1200 577V628H0Z" fill="#c7e9fb" opacity=".63"/>
+<ellipse cx="286" cy="250" rx="560" ry="390" fill="url(#leftLight)" opacity=".84"/>
+<g stroke="#6cddff" stroke-width="2.5" fill="none" opacity=".82" filter="url(#softGlow)">
+<path d="M720 219H744V356H697V444H758"/><path d="M1132 231H1176V427H1126"/><path d="M720 337H752"/><path d="M1118 350H1176"/></g>
+<g fill="#efffff" stroke="#a0eaff" stroke-width="2"><circle cx="720" cy="219" r="8"/><circle cx="697" cy="356" r="8"/><circle cx="720" cy="337" r="8"/><circle cx="697" cy="444" r="8"/><circle cx="1176" cy="231" r="8"/><circle cx="1176" cy="427" r="8"/></g>
+<g>
+<path d="M755 186 L945 86 1135 186 945 286 Z" fill="#103f66" opacity=".34" filter="url(#halo)"/>
+<path d="M755 186 L945 86 1135 186 945 286 Z" fill="url(#plate0)" fill-opacity="1" stroke="#dcf9ff" stroke-width="2.5" stroke-linejoin="round" filter="url(#softGlow)"/>
+<path d="M755 186 L945 86 1135 186 945 286 Z" fill="none" stroke="#efffff" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M779 196 L945 282 1115 194" fill="none" stroke="#5bc2ee" stroke-opacity=".46" stroke-width="2"/>
+</g><g>
+<path d="M755 281 L945 181 1135 281 945 381 Z" fill="#103f66" opacity=".34" filter="url(#halo)"/>
+<path d="M755 281 L945 181 1135 281 945 381 Z" fill="url(#plate1)" fill-opacity="0.9" stroke="#dcf9ff" stroke-width="2.5" stroke-linejoin="round" filter="url(#softGlow)"/>
+<path d="M755 281 L945 181 1135 281 945 381 Z" fill="none" stroke="#efffff" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M779 291 L945 377 1115 289" fill="none" stroke="#5bc2ee" stroke-opacity=".46" stroke-width="2"/>
+</g><g>
+<path d="M755 376 L945 276 1135 376 945 476 Z" fill="#103f66" opacity=".34" filter="url(#halo)"/>
+<path d="M755 376 L945 276 1135 376 945 476 Z" fill="url(#plate0)" fill-opacity="0.9" stroke="#dcf9ff" stroke-width="2.5" stroke-linejoin="round" filter="url(#softGlow)"/>
+<path d="M755 376 L945 276 1135 376 945 476 Z" fill="none" stroke="#efffff" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M779 386 L945 472 1115 384" fill="none" stroke="#5bc2ee" stroke-opacity=".46" stroke-width="2"/>
+</g><g>
+<path d="M755 472 L945 372 1135 472 945 572 Z" fill="#103f66" opacity=".34" filter="url(#halo)"/>
+<path d="M755 472 L945 372 1135 472 945 572 Z" fill="url(#plate1)" fill-opacity="1" stroke="#dcf9ff" stroke-width="2.5" stroke-linejoin="round" filter="url(#softGlow)"/>
+<path d="M755 472 L945 372 1135 472 945 572 Z" fill="none" stroke="#efffff" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M779 482 L945 568 1115 480" fill="none" stroke="#5bc2ee" stroke-opacity=".46" stroke-width="2"/>
+</g>
+<g fill="#d8f7ff" stroke="#b7eaff" stroke-linejoin="round">
+<rect x="925" y="120" width="40" height="27" rx="4" fill="url(#icon)" stroke-width="1"/><path d="M945 147V181M884 181H1006M884 181V205M945 181V205M1006 181V205" stroke="#dff8ff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="869" y="198" width="31" height="27" rx="3"/><rect x="929" y="198" width="31" height="27" rx="3"/><rect x="990" y="198" width="31" height="27" rx="3"/>
+<circle cx="945" cy="272" r="17" fill="url(#icon)"/><circle cx="903" cy="286" r="11"/><circle cx="987" cy="286" r="11"/>
+<path d="M913 320q2-29 32-29t32 29z" fill="url(#icon)"/><path d="M883 319q2-22 22-22t20 22zM963 319q2-22 22-22t20 22z"/>
+<rect x="882" y="346" width="34" height="77" rx="4" fill="url(#icon)"/><g stroke="#14618d" stroke-width="4" fill="none"><path d="m890 359 6 6 12-13m-18 29 6 6 12-13m-18 29 6 6 12-13"/></g>
+<g stroke="#dffaff" stroke-width="5" stroke-linecap="round"><path d="M932 360h85m-85 15h66m-66 15h83m-83 15h55"/></g>
+<path d="M945 425 Q969 444 989 444 L983 491 Q974 521 945 536 Q916 521 907 491 L901 444 Q925 444 945 425Z" fill="url(#shield)" stroke="#eaffff" stroke-width="9"/>
+<path d="m923 478 15 16 29-30" fill="none" stroke="#f3ffff" stroke-width="9" stroke-linecap="round"/></g>
+<g id="brand" fill="#061333"><text x="62" y="75" font-family="Georgia,'Times New Roman',serif" font-size="52" font-weight="bold" letter-spacing="-2.5">JAZB</text><path d="M213 38V77" fill="none" stroke="#071c3f" stroke-width="2"/></g>
+<g id="series"><path d="M67 110H553L530 159H67Z" fill="url(#navy)"/><path d="M560 110H574L551 159H537Z" fill="#86cafa"/><text x="91" y="146" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="600" letter-spacing="5.6" fill="#fff">FRIDAY FRAMEWORK</text></g>
+<g id="issue"><text x="66" y="220" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="bold" font-style="italic" fill="#4387b7">002</text><path d="M160 212H484" fill="none" stroke="#5eb6ed" stroke-width="2"/></g>
+<g id="headline" filter="url(#textShadow)"><text x="63" y="292" font-family="Georgia,'Times New Roman',serif" font-size="75" font-weight="bold" letter-spacing="-1.8" fill="#071634">Governance &amp;</text><text x="63" y="367" font-family="Georgia,'Times New Roman',serif" font-size="75" font-weight="bold" letter-spacing="-1.8" fill="#071634">Accountability</text></g>
+<g id="subtitle"><text x="66" y="432" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="400" fill="#061638">Who Is Responsible for Cybersecurity?</text></g>
+<g id="topics"><path d="M69 483H610L590 529H51Z" fill="url(#tag)" opacity=".93"/><text x="80" y="515" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" fill="#071b3c">Governance • Responsibility • Accountability</text></g>
+<g id="date"><path d="M63 572V601" fill="none" stroke="#6bbaf0" stroke-width="5"/><text x="82" y="595" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="600" letter-spacing=".5" fill="#0b2045">JAZB | November 13, 2026</text></g>
+</svg>
