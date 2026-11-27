@@ -103,3 +103,7 @@ a.term{text-decoration:underline dotted;text-underline-offset:3px;text-decoratio
   .diagram-scroll img{min-width:860px}
   .diagram-hint{display:inline}
 }
+
+/* Friday Framework article covers, matched to Insights archive cards */
+.article-cover{margin:0 0 28px}
+.article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/628;object-fit:cover;border-radius:10px;border:1px solid rgba(167,200,220,.24)}
