@@ -1,4 +1,4 @@
-/* Progressive enhancement: all seven entries remain readable without JavaScript. */
+/* Progressive enhancement: all entries remain readable without JavaScript. */
 (() => {
   'use strict';
   const group = document.querySelector('.ix-filters');
@@ -30,6 +30,7 @@
   function fromHash() {
     if (location.hash === '#friday-framework') apply('ff');
     else if (location.hash === '#themes') apply('themes');
+    else if (location.hash === '#in-practice') apply('practice');
     else apply('all');
   }
   group.hidden = false;

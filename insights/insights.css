@@ -3,7 +3,7 @@
 .ix-body{background:#edf4f6;color:#193446;padding:55px 0 76px}
 .ix-heading{font-size:clamp(1.7rem,3vw,2.45rem);margin:0 0 10px}
 .ix-sub{max-width:760px;margin:0 0 24px;color:#425e6e}
-.ix-series{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:26px 0 44px}
+.ix-series{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:16px;margin:26px 0 44px}
 .ix-series-item{display:flex;flex-direction:column;gap:7px;min-width:0;padding:23px 20px;border-radius:10px;color:#f5fbff;background:linear-gradient(145deg,#193a50,#102635);border:1px solid #42657b;transition:transform .15s,border-color .15s}
 .ix-series-item:nth-child(2){background:linear-gradient(145deg,#255473,#19384c)}
 .ix-series-item:nth-child(3){background:linear-gradient(145deg,#1b4553,#14313f)}
