@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 628" width="1200" height="628" role="img" aria-labelledby="title desc">
+<title id="title">When the Cloud Fails, Who Governs the AI?</title>
+<desc id="desc">JAZB in Practice 001. One of three server connections to a cloud is interrupted.</desc>
+<defs>
+<radialGradient id="sky" cx="77%" cy="43%" r="75%"><stop stop-color="#15456a"/><stop offset=".52" stop-color="#0a213b"/><stop offset="1" stop-color="#061325"/></radialGradient>
+<linearGradient id="glass" x2=".22" y2="1"><stop stop-color="#4389aa"/><stop offset="1" stop-color="#0c233f"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#ffb047"/><stop offset="1" stop-color="#ffd893"/></linearGradient>
+<pattern id="grid" width="88" height="44" patternUnits="userSpaceOnUse"><path d="M0 0L88 44M0 44L88 0" stroke="#75cafa" opacity=".11" fill="none"/></pattern>
+<linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+<mask id="right"><rect width="760" height="628" fill="url(#fade)" x="450"/></mask>
+<filter id="halo" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="6"/></filter>
+<path id="cloud" d="M-95 0a54 54 0 0 1-2-108A83 83 0 0 1 62-127A64 64 0 1 1 87 0Z"/>
+<g id="unit" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round">
+<path d="M-59 0L0-29 59 0V18L0 47 -59 18Z" fill="#08192d"/>
+<path d="M-59 0L0 29 59 0 0-29Z" fill="url(#glass)"/>
+<path d="M0 29V47L59 18V0Z" fill="currentColor" opacity=".18"/>
+<path d="M-50 13l25 12M14 31l4-2m4-2 4-2m4-2 4-2" stroke-width="3"/>
+</g>
+<g id="rack"><use xlink:href="#unit" y="46"/><use xlink:href="#unit" y="23"/><use xlink:href="#unit"/><path d="M-32 0L0-16 32 0 0 16Z" fill="none" stroke="currentColor" opacity=".6"/></g>
+</defs>
+<rect width="1200" height="628" fill="url(#sky)"/>
+<rect width="1200" height="628" fill="url(#grid)" mask="url(#right)"/>
+<g transform="translate(903 253)">
+<g fill="none" stroke="#74c5f2" opacity=".36">
+<path d="M-282 56L0-85 282 56V166L0 307 -282 166Z" stroke-dasharray="3 7"/>
+<path d="M-259 151L0 22 259 151 0 281Z M-239 151L0 32 239 151 0 270Z"/>
+<path d="M-166-68v-62l59-29M149-95v-45l-63-32M-219-16v98M222-40v112"/>
+</g>
+<g fill="none" stroke-width="3" stroke-linejoin="round">
+<path d="M-80 0v34l-87 44v45 M80 0v34l87 44v45" stroke="#90e2ff"/>
+<path d="M0 0V70M0 124V200" stroke="#ffaf38" stroke-dasharray="7 5"/>
+<g stroke="#78c6ec" stroke-width="1.3"><use xlink:href="#cloud" y="-20" opacity=".35"/><use xlink:href="#cloud" y="-10" opacity=".65"/></g>
+<use xlink:href="#cloud" stroke="#69daff" filter="url(#halo)"/>
+<use xlink:href="#cloud" fill="url(#glass)" stroke="#b0eaff"/>
+</g>
+<g fill="#94e6ff"><circle cx="-167" cy="78" r="5"/><circle cx="167" cy="78" r="5"/><circle cx="-80" r="5"/><circle cx="80" r="5"/></g>
+<g fill="#ffb449"><circle r="6"/><circle cy="96" r="20" filter="url(#halo)" opacity=".5"/></g>
+<path d="M0 75L21 96 0 117 -21 96Z" fill="#201e23" stroke="#ffc060" stroke-width="2"/>
+<path d="M0 86v12m0 5v3" stroke="#ffc060" stroke-width="4"/>
+<use xlink:href="#rack" x="-167" y="123" color="#86d6fa"/><use xlink:href="#rack" x="167" y="123" color="#86d6fa"/><use xlink:href="#rack" y="195" color="#ffbc57"/>
+</g>
+<g fill="#f5f7ff" font-family="Arial, sans-serif">
+<text x="65" y="78" font-family="Georgia,serif" font-size="52" font-weight="bold" letter-spacing="-2.5">JAZB</text>
+<path stroke="#54708a" d="M230 61H650M66 552H1134"/>
+<rect x="67" y="121" width="299" height="43" fill="url(#gold)"/>
+<text x="85" y="150" font-size="20" letter-spacing="3.3" font-weight="bold" fill="#07172b">JAZB IN PRACTICE</text>
+<text x="386" y="151" font-size="24" letter-spacing="2" font-weight="bold" fill="#ffc162">001</text>
+<g font-family="Georgia,serif" font-weight="bold" font-size="65" letter-spacing="-2">
+<text x="63" y="254">When the Cloud</text>
+<text x="63" y="330">Fails,</text>
+<text x="63" y="413" font-size="54" fill="#ffc162">Who Governs the AI?</text>
+</g>
+<text x="67" y="504" font-size="21" fill="#c3d6e8" letter-spacing=".6">Authority  •  Enforcement  •  Resilience</text>
+<text x="67" y="597" font-size="20" font-weight="bold">JAZB  |  December 14, 2026</text>
+<text x="1134" y="597" text-anchor="end" font-size="19" fill="#b1cbe1">JAZBFramework.org</text>
+</g></svg>
